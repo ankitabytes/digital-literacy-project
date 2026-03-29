@@ -94,5 +94,16 @@ Wrote a 200–250 word case study on phishing. Created a Stay Safe Online checkl
 | Resource | Link |
 | :---- | :---- |
 | Google Form – Digital Literacy Quiz | *https://docs.google.com/forms/d/e/1FAIpQLSdiWz9HueBRnasVUiADG-MGT10qSdtESSujAW32TnQPvS0-Xw/viewform?usp=publish-editor* |
-| GitHub Profile |  |
+| GitHub Profile |https://github.com/ankitabytes  |
 | LinkedIn Profile | www.linkedin.com/in/ankita-prasad-110131315 |
+
+## Tools & Platforms Used
+
+- [Canva](https://canva.com) – Infographic design (Task 1\)  
+- [GitHub](https://github.com) – Version control and portfolio (Task 2\)  
+- [LinkedIn](https://linkedin.com) – Professional networking (Task 2\)  
+- [StackOverflow](https://stackoverflow.com) – Data science learning (Task 2\)  
+- [HackerRank](https://hackerrank.com) – Coding practice (Task 3\)  
+- [Google Forms](https://forms.google.com) – Quiz creation (Task 3\)
+
+---
